@@ -6,13 +6,14 @@
     ":configMigration"
   ],
   "rebaseWhen": "behind-base-branch",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "labels": ["dependencies"],
   "commitMessagePrefix": "chore(deps):",
   "commitMessageTopic": "{{depName}}",
   "prConcurrentLimit": 5,
   "prHourlyLimit": 3,
-  "schedule": ["before 5am"],
   "timezone": "UTC",
   "minimumReleaseAge": "3 days",
   "branchConcurrentLimit": 10,
