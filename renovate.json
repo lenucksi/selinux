@@ -1,8 +1,9 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "forkProcessing": "enabled",
   "extends": [
     "config:recommended",
-    "helpers:pinGitHubActionsDigests",
+    "helpers:pinGitHubActionDigests",
     ":configMigration"
   ],
   "rebaseWhen": "behind-base-branch",
